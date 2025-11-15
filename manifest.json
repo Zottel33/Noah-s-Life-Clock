@@ -1,0 +1,21 @@
+{
+  "short_name": "Noah's Uhr",
+  "name": "Noah's Lebensuhr",
+  "description": "Eine Webanwendung, die das Alter von Noah Heinrich anzeigt und bis zu seinem nächsten Geburtstag herunterzählt.",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a"
+}

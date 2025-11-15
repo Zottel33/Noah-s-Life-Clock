@@ -1,0 +1,5 @@
+{
+  "name": "Noah's Life Clock",
+  "description": "A web application that displays the age of Noah Heinrich in years, days, hours, and minutes, and counts down to his next birthday. The calculation is based on his birth date: October 28, 2025, at 2:10 AM.",
+  "requestFramePermissions": []
+}
